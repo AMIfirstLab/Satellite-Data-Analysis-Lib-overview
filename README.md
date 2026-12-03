@@ -1,7 +1,9 @@
 # satprep
 
-> [!NOTE]
-> **코드 열람 안내**. [구현 저장소](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib)는 비공개입니다. 이 페이지에서 기존 프로젝트 설명과 데모 그림을 볼 수 있습니다. 아래 설치 및 실행 예제를 사용하려면 구현 저장소 접근 권한이 필요합니다.
+> [!IMPORTANT]
+> **프로젝트 파일 열람 안내**. 실제 프로젝트 파일은 [비공개 구현 저장소](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib)에 있습니다. [파일 목록](#프로젝트-파일-열람)에서 실제 경로와 공개 여부를 확인할 수 있습니다. **비공개**로 표시된 파일의 열람 및 다운로드는 권한이 있는 공동연구자만 할 수 있습니다.
+>
+> 아래 설치 및 실행 예제를 사용하려면 구현 저장소 접근 권한이 필요합니다.
 
 
 위성영상 딥러닝 워크플로우를 위한 **위성영상 전처리, 품질 분석, 해상도 향상, 다중시기 합성 라이브러리**입니다.
@@ -369,73 +371,58 @@ stack = np.stack([image_t1, image_t2, image_t3], axis=0)
 composite = create_clear_sky_composite(stack)
 ```
 
-<details>
-<summary>프로젝트 파일 구조</summary>
+## 프로젝트 파일 열람
 
-```text
-Satellite-Data-Analysis-Lib/
-├── README.md [공개]
-├── docs/
-│   └── assets/
-│       ├── satprep_grid_quality.gif [공개]
-│       ├── satprep_super_resolution.gif [공개]
-│       └── satprep_temporal_composite.gif [공개]
-├── satprep/
-│   ├── cli/
-│   │   ├── __init__.py [비공개]
-│   │   └── main.py [비공개]
-│   ├── export/
-│   │   ├── __init__.py [비공개]
-│   │   ├── coco.py [비공개]
-│   │   ├── geotiff.py [비공개]
-│   │   ├── report.py [비공개]
-│   │   ├── torchgeo.py [비공개]
-│   │   └── yolo.py [비공개]
-│   ├── fusion/
-│   │   ├── __init__.py [비공개]
-│   │   ├── composite.py [비공개]
-│   │   ├── registration.py [비공개]
-│   │   ├── shadow_fusion.py [비공개]
-│   │   └── temporal_stack.py [비공개]
-│   ├── grid/
-│   │   ├── __init__.py [비공개]
-│   │   ├── chip.py [비공개]
-│   │   ├── sampler.py [비공개]
-│   │   └── tiler.py [비공개]
-│   ├── io/
-│   │   ├── __init__.py [비공개]
-│   │   ├── metadata.py [비공개]
-│   │   ├── raster.py [비공개]
-│   │   └── stac.py [비공개]
-│   ├── quality/
-│   │   ├── __init__.py [비공개]
-│   │   ├── blur.py [비공개]
-│   │   ├── classifier.py [비공개]
-│   │   ├── cloud.py [비공개]
-│   │   ├── entropy.py [비공개]
-│   │   ├── report.py [비공개]
-│   │   ├── shadow.py [비공개]
-│   │   ├── sharpness.py [비공개]
-│   │   ├── utils.py [비공개]
-│   │   └── visibility.py [비공개]
-│   ├── restoration/
-│   │   ├── __init__.py [비공개]
-│   │   ├── deblur.py [비공개]
-│   │   ├── pansharpen.py [비공개]
-│   │   ├── super_resolution.py [비공개]
-│   │   └── upscale.py [비공개]
-│   └── __init__.py [비공개]
-├── tests/
-│   ├── __init__.py [비공개]
-│   ├── test_fusion.py [비공개]
-│   ├── test_quality.py [비공개]
-│   ├── test_raster.py [비공개]
-│   ├── test_super_resolution.py [비공개]
-│   ├── test_tiler.py [비공개]
-│   └── test_upscale.py [비공개]
-├── .gitignore [비공개]
-├── LICENSE [공개]
-└── pyproject.toml [비공개]
-```
-
-</details>
+| 파일 경로 | 공개 범위 |
+| --- | --- |
+| [`.gitignore`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/.gitignore) | **비공개** |
+| [`LICENSE`](./LICENSE) | 공개 |
+| [`README.md`](./README.md) | 공개 |
+| [`docs/assets/satprep_grid_quality.gif`](./docs/assets/satprep_grid_quality.gif) | 공개 |
+| [`docs/assets/satprep_super_resolution.gif`](./docs/assets/satprep_super_resolution.gif) | 공개 |
+| [`docs/assets/satprep_temporal_composite.gif`](./docs/assets/satprep_temporal_composite.gif) | 공개 |
+| [`pyproject.toml`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/pyproject.toml) | **비공개** |
+| [`satprep/__init__.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/__init__.py) | **비공개** |
+| [`satprep/cli/__init__.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/cli/__init__.py) | **비공개** |
+| [`satprep/cli/main.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/cli/main.py) | **비공개** |
+| [`satprep/export/__init__.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/export/__init__.py) | **비공개** |
+| [`satprep/export/coco.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/export/coco.py) | **비공개** |
+| [`satprep/export/geotiff.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/export/geotiff.py) | **비공개** |
+| [`satprep/export/report.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/export/report.py) | **비공개** |
+| [`satprep/export/torchgeo.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/export/torchgeo.py) | **비공개** |
+| [`satprep/export/yolo.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/export/yolo.py) | **비공개** |
+| [`satprep/fusion/__init__.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/fusion/__init__.py) | **비공개** |
+| [`satprep/fusion/composite.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/fusion/composite.py) | **비공개** |
+| [`satprep/fusion/registration.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/fusion/registration.py) | **비공개** |
+| [`satprep/fusion/shadow_fusion.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/fusion/shadow_fusion.py) | **비공개** |
+| [`satprep/fusion/temporal_stack.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/fusion/temporal_stack.py) | **비공개** |
+| [`satprep/grid/__init__.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/grid/__init__.py) | **비공개** |
+| [`satprep/grid/chip.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/grid/chip.py) | **비공개** |
+| [`satprep/grid/sampler.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/grid/sampler.py) | **비공개** |
+| [`satprep/grid/tiler.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/grid/tiler.py) | **비공개** |
+| [`satprep/io/__init__.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/io/__init__.py) | **비공개** |
+| [`satprep/io/metadata.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/io/metadata.py) | **비공개** |
+| [`satprep/io/raster.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/io/raster.py) | **비공개** |
+| [`satprep/io/stac.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/io/stac.py) | **비공개** |
+| [`satprep/quality/__init__.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/quality/__init__.py) | **비공개** |
+| [`satprep/quality/blur.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/quality/blur.py) | **비공개** |
+| [`satprep/quality/classifier.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/quality/classifier.py) | **비공개** |
+| [`satprep/quality/cloud.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/quality/cloud.py) | **비공개** |
+| [`satprep/quality/entropy.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/quality/entropy.py) | **비공개** |
+| [`satprep/quality/report.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/quality/report.py) | **비공개** |
+| [`satprep/quality/shadow.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/quality/shadow.py) | **비공개** |
+| [`satprep/quality/sharpness.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/quality/sharpness.py) | **비공개** |
+| [`satprep/quality/utils.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/quality/utils.py) | **비공개** |
+| [`satprep/quality/visibility.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/quality/visibility.py) | **비공개** |
+| [`satprep/restoration/__init__.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/restoration/__init__.py) | **비공개** |
+| [`satprep/restoration/deblur.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/restoration/deblur.py) | **비공개** |
+| [`satprep/restoration/pansharpen.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/restoration/pansharpen.py) | **비공개** |
+| [`satprep/restoration/super_resolution.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/restoration/super_resolution.py) | **비공개** |
+| [`satprep/restoration/upscale.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/satprep/restoration/upscale.py) | **비공개** |
+| [`tests/__init__.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/tests/__init__.py) | **비공개** |
+| [`tests/test_fusion.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/tests/test_fusion.py) | **비공개** |
+| [`tests/test_quality.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/tests/test_quality.py) | **비공개** |
+| [`tests/test_raster.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/tests/test_raster.py) | **비공개** |
+| [`tests/test_super_resolution.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/tests/test_super_resolution.py) | **비공개** |
+| [`tests/test_tiler.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/tests/test_tiler.py) | **비공개** |
+| [`tests/test_upscale.py`](https://github.com/AMIfirstLab/Satellite-Data-Analysis-Lib/blob/a57ed61834e1b3679397b7086473c152ae7500ec/tests/test_upscale.py) | **비공개** |
